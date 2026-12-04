@@ -1,0 +1,265 @@
+Denes Jardany Non-Commercial Source-Available License (DJ-NCSA)
+Version 1.0.0 | Effective Date: 2026-12-04
+Licensor: Denes Jardany <denes.jardany@gmail.com>
+
+================================================================================
+PREAMBLE & CANONICAL REFERENCE
+================================================================================
+
+This License governs the use, modification, and distribution of any software,
+source code, documentation, configuration, asset, or other copyrightable work
+("Covered Work") that includes this License or links to this canonical License
+repository in its LICENSE file or repository notice.
+
+Unless a Covered Work explicitly designates a different version tag, the
+version referenced in the Covered Work's LICENSE file (e.g., DJ-NCSA v1.0.0)
+governs that Covered Work.
+
+================================================================================
+1. DEFINITIONS
+================================================================================
+
+1.1 "Licensor" means Denes Jardany (denes.jardany@gmail.com), or any successor
+    or co-author expressly named in the copyright notice of a Covered Work.
+
+1.2 "Covered Work" means the original work of authorship (including source code,
+    compiled code, documentation, schemas, media, and assets) made available by
+    Licensor under this License, together with all associated notices.
+
+1.3 "Modification" means any addition to, deletion from, or change to the
+    substance or structure of a Covered Work, or any file or asset derived from
+    a Covered Work.
+
+1.4 "Derivative Work" means any work based upon or incorporating a Covered Work
+    or any substantial portion thereof, including forks, ports, translations,
+    adaptations, and combined works containing Modifications.
+
+1.5 "Non-Commercial Use" means use solely for personal, private, academic,
+    scholarly research, or non-profit educational purposes where no direct or
+    indirect fee, revenue, monetary compensation, paid subscription, paid
+    hosting/SaaS, advertising monetization, consulting service, or business or
+    enterprise operational advantage is sought or obtained.
+
+1.6 "Commercial Use" means any use that is not Non-Commercial Use, including
+    without limitation:
+    (a) any use by or on behalf of a for-profit business or commercial entity
+        for internal operations, product development, or client work;
+    (b) selling, licensing, renting, leasing, or charging for access to the
+        Covered Work or a Derivative Work;
+    (c) offering the Covered Work or a Derivative Work as part of a commercial
+        or revenue-generating product, service, hosted platform, or SaaS; or
+    (d) bundling or distributing the Covered Work or a Derivative Work to drive
+        paid tiers, sponsorships, or commercial promotions.
+
+1.7 "You" (or "Licensee") means an individual or legal entity exercising any
+    permissions granted by this License.
+
+================================================================================
+2. GRANT OF COPYRIGHT LICENSE (NON-COMMERCIAL ONLY)
+================================================================================
+
+Subject to Your strict and continuous compliance with all terms, conditions,
+and restrictions of this License, Licensor hereby grants You a worldwide,
+royalty-free, non-exclusive, non-sublicensable, revocable (under Section 6)
+copyright license to:
+
+  (a) view, download, compile, execute, and study the Covered Work solely for
+      Non-Commercial Use;
+  (b) create Modifications and Derivative Works solely for Non-Commercial Use;
+      and
+  (c) publicly share or distribute Your Derivative Works (either in complete
+      source code form, or in compiled/executable form accompanied by complete
+      corresponding source code) solely for Non-Commercial Use and in strict
+      compliance with Sections 3 and 4.
+
+All Commercial Use is expressly excluded from this grant. To obtain a separate
+written commercial license, contact Licensor at: denes.jardany@gmail.com.
+
+================================================================================
+3. CONDITIONS & SHARE-ALIKE (COPYLEFT) OBLIGATIONS
+================================================================================
+
+Your exercise of any right under Section 2 is strictly conditioned upon all of
+the following:
+
+3.1 Attribution & Canonical Link Back
+    You must retain, intact and unmodified, all copyright notices, author
+    credits ("Denes Jardany"), patent notices, warranty disclaimers, and license
+    notices in all copies and Derivative Works. In addition, any public
+    distribution, repository fork, documentation, or user-facing "About" /
+    credits notice of a Derivative Work must include a clear, prominent
+    attribution notice stating:
+      (a) that the work is based on or incorporates the Covered Work by
+          Denes Jardany;
+      (b) a direct clickable link (or full URL) to the originating Covered Work
+          repository; and
+      (c) a direct clickable link (or full URL) to this canonical License
+          repository, identifying the applicable License name and version
+          (e.g., "Licensed under DJ-NCSA v1.0.0").
+
+3.2 Share-Alike (Copyleft)
+    If You distribute, publish, host publicly, or otherwise make available any
+    Modification or Derivative Work (including via public forks or source
+    repositories), You must:
+      (a) license the entire Modification or Derivative Work as a whole under
+          this exact License (DJ-NCSA v1.0.0, or a newer version if explicitly
+          permitted by the Covered Work's notice);
+      (b) make the complete corresponding source code, build scripts, and
+          installation instructions for the Derivative Work publicly available
+          under this License at no charge beyond reasonable physical media
+          cost; and
+      (c) not impose any further restrictions, technical protection measures,
+          or incompatible terms on recipients' exercise of rights granted by
+          this License.
+
+3.3 Clear Marking of Modifications
+    Any file You modify and any Derivative Work You distribute must carry
+    prominent notices stating that You modified the work, identifying You as
+    the modifier, and recording the date and general nature of the changes.
+
+================================================================================
+4. EXPRESS PROHIBITIONS & RESTRICTIONS
+================================================================================
+
+4.1 No Commercial Use
+    You may not use, reproduce, modify, host, or distribute the Covered Work or
+    any Derivative Work for any Commercial Use without a separate prior written
+    license agreement signed by Licensor.
+
+4.2 No Redistribution of Unmodified Copies or Standalone Re-Uploads
+    You may not redistribute, mirror, re-upload, repackage, or publish
+    unmodified copies of the Covered Work (in whole or in substantial part) as
+    a standalone repository, package registry entry, archive, mobile/desktop
+    app, or product, whether for free or for a fee. Third parties seeking the
+    unmodified Covered Work must obtain it directly from Licensor's official
+    repository.
+    (Clarification: Creating a standard Git fork solely to prepare a pull
+    request back to Licensor, or maintaining a private personal backup, is
+    permitted provided it is not promoted, indexed as an independent release,
+    or redistributed as a standalone product.)
+
+4.3 No Removal of Notices or Sublicensing
+    You may not remove, obscure, alter, or bypass any copyright, attribution,
+    version, or license notice, nor grant sublicenses on terms inconsistent
+    with this License.
+
+4.4 No Trademark or Endorsement Rights
+    This License does not grant any right to use the name, handle, trademarks,
+    service marks, or logos of Licensor to endorse, promote, or imply
+    sponsorship of Your Derivative Work without prior written permission,
+    except as strictly required to satisfy the factual attribution requirement
+    in Section 3.1.
+
+================================================================================
+5. PATENT GRANT & TERMINATION ON PATENT LITIGATION
+================================================================================
+
+5.1 Limited Non-Commercial Patent Grant
+    Subject to Your full compliance with this License and strictly limited to
+    Non-Commercial Use, Licensor grants You a non-exclusive, worldwide,
+    royalty-free patent license under Licensor's "Necessary Claims" (meaning
+    those claims of patents owned or licensable by Licensor that would
+    necessarily be infringed by the Covered Work as provided by Licensor,
+    excluding third-party combinations or Modifications not made by Licensor)
+    solely to make, use, and share the Covered Work and permitted Derivative
+    Works under Section 2.
+
+5.2 Automatic Termination Upon Patent Litigation
+    If You (or any affiliate, parent, subsidiary, or entity acting in concert
+    with You) initiate or actively participate in any patent litigation,
+    administrative patent challenge, or formal legal claim (including a
+    cross-claim or counterclaim in a lawsuit) against Licensor or any
+    contributor alleging that the Covered Work or any contribution incorporated
+    therein directly or contributorily infringes any patent, then all patent
+    AND copyright licenses granted to You under this License shall terminate
+    automatically and immediately as of the date such litigation or claim is
+    filed.
+
+================================================================================
+6. TERM & TERMINATION
+================================================================================
+
+6.1 Automatic Termination on Breach
+    This License is effective until terminated. Any failure by You to comply
+    with any term, condition, or restriction of this License—including any
+    unauthorized Commercial Use or prohibited redistribution—automatically and
+    immediately terminates all rights and licenses granted to You under this
+    License without requiring prior notice from Licensor.
+
+6.2 Effect of Termination
+    Upon termination, You must immediately cease all use, reproduction,
+    modification, hosting, and distribution of the Covered Work and any
+    Derivative Works, and permanently delete or destroy all copies in Your
+    possession or control. Sections 1, 4, 5.2, 6, 7, 8, and 9 survive any
+    termination of this License.
+
+6.3 Downstream Recipients
+    Termination of Your rights does not automatically terminate the licenses
+    of downstream recipients who received a valid Derivative Work from You and
+    who themselves remain in full compliance with this License. Licensor
+    reserves all rights, remedies, and injunctive relief available at law or
+    in equity for any breach.
+
+================================================================================
+7. DISCLAIMER OF WARRANTY & NO SUPPORT
+================================================================================
+
+THE COVERED WORK AND THIS LICENSE ARE PROVIDED "AS IS" AND "WITH ALL FAULTS",
+WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT
+LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, SYSTEM INTEGRATION, OR
+NON-INFRINGEMENT.
+
+LICENSOR MAKES NO REPRESENTATION THAT THE COVERED WORK WILL MEET YOUR
+REQUIREMENTS, OPERATE WITHOUT INTERRUPTION OR ERROR, OR BE FREE OF DEFECTS OR
+SECURITY VULNERABILITIES.
+
+NO SUPPORT OR MAINTENANCE OBLIGATION: LICENSOR HAS NO OBLIGATION TO PROVIDE
+TECHNICAL SUPPORT, MAINTENANCE, UPDATES, BUG FIXES, SECURITY PATCHES, OR
+DOCUMENTATION FOR ANY COVERED WORK. THE ENTIRE RISK AS TO THE QUALITY AND
+PERFORMANCE OF THE COVERED WORK RESTS SOLELY WITH YOU.
+
+================================================================================
+8. LIMITATION OF LIABILITY
+================================================================================
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT AND UNDER NO
+LEGAL THEORY (WHETHER IN CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY, OR
+OTHERWISE) SHALL LICENSOR OR ANY CONTRIBUTOR BE LIABLE TO YOU OR ANY THIRD
+PARTY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, CONSEQUENTIAL,
+OR PUNITIVE DAMAGES WHATSOEVER—INCLUDING WITHOUT LIMITATION LOSS OF DATA, LOSS
+OF PROFITS, LOSS OF REVENUE, LOSS OF GOODWILL, BUSINESS INTERRUPTION, OR
+COMPUTER FAILURE OR MALFUNCTION—ARISING OUT OF OR RELATING TO THIS LICENSE OR
+THE USE OR INABILITY TO USE THE COVERED WORK, EVEN IF LICENSOR HAS BEEN ADVISED
+OF THE POSSIBILITY OF SUCH DAMAGES.
+
+TO THE EXTENT ANY LIABILITY CANNOT BE LAWFULLY DISCLAIMED, LICENSOR'S TOTAL
+AGGREGATE LIABILITY SHALL NOT EXCEED ZERO U.S. DOLLARS ($0.00) OR THE MINIMUM
+AMOUNT MANDATED BY NON-WAIVABLE APPLICABLE LAW.
+
+================================================================================
+9. GENERAL PROVISIONS
+================================================================================
+
+9.1 Versioning & Canonical Governance
+    This License is maintained and versioned in Licensor's canonical License
+    repository (see CHANGELOG.md for version history). Covered Works link to
+    this License by specifying a version identifier (e.g., DJ-NCSA v1.0.0).
+    Where a Covered Work links to a pinned version tag or commit, that exact
+    version governs unless Licensor updates the Covered Work's LICENSE notice.
+
+9.2 Severability
+    If any provision of this License is held by a court of competent
+    jurisdiction to be invalid, illegal, or unenforceable, that provision shall
+    be enforced to the maximum extent permissible to effect the intent of this
+    License, and the remaining provisions shall remain in full force and effect.
+
+9.3 No Waiver & Reservation of Rights
+    No failure or delay by Licensor in enforcing any right under this License
+    shall operate as a waiver thereof. All rights not expressly granted by
+    Licensor under this License are strictly reserved.
+
+9.4 Contact & Commercial Licensing Inquiries
+    For commercial licensing, permissions beyond the scope of this License, or
+    attribution questions, contact:
+      Denes Jardany <denes.jardany@gmail.com>
