@@ -9,8 +9,8 @@ Repository : <REPO_NAME>
 Source URL : <REPO_URL>
 License    : Denes Jardany Non-Commercial Source-Available License (DJ-NCSA)
 Version    : v1.0.0
-Canonical  : https://github.com/denesjardany-coder/license/blob/v1.0.0/LICENSE
-Changelog  : https://github.com/denesjardany-coder/license/blob/v1.0.0/CHANGELOG.md
+Canonical  : https://github.com/DenesJardany/license/blob/v1.0.0/LICENSE
+Changelog  : https://github.com/DenesJardany/license/blob/v1.0.0/CHANGELOG.md
 
 This repository ("Covered Work") is licensed under the Denes Jardany
 Non-Commercial Source-Available License (DJ-NCSA), Version 1.0.0, whose full,

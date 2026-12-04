@@ -44,7 +44,7 @@ Pinning the URL to a specific release tag (e.g., `/blob/v1.0.0/LICENSE`) ensures
 ```markdown
 ## License
 
-This project is licensed under the **Denes Jardany Non-Commercial Source-Available License (`DJ-NCSA v1.0.0`)** — see the [LICENSE](LICENSE) file and the [canonical license repository](https://github.com/denesjardany-coder/license/blob/v1.0.0/LICENSE) for full terms.
+This project is licensed under the **Denes Jardany Non-Commercial Source-Available License (`DJ-NCSA v1.0.0`)** — see the [LICENSE](LICENSE) file and the [canonical license repository](https://github.com/DenesJardany/license/blob/v1.0.0/LICENSE) for full terms.
 
 - Free for personal, academic, research, and non-profit educational use (with attribution & share-alike).
 - Commercial use requires a separate written license from [Denes Jardany](mailto:denes.jardany@gmail.com).
@@ -53,7 +53,7 @@ This project is licensed under the **Denes Jardany Non-Commercial Source-Availab
 Optional Markdown badge:
 
 ```markdown
-[![License: DJ-NCSA v1.0.0](https://img.shields.io/badge/License-DJ--NCSA%20v1.0.0-blue.svg)](https://github.com/denesjardany-coder/license/blob/v1.0.0/LICENSE)
+[![License: DJ-NCSA v1.0.0](https://img.shields.io/badge/License-DJ--NCSA%20v1.0.0-blue.svg)](https://github.com/DenesJardany/license/blob/v1.0.0/LICENSE)
 ```
 
 ### 3. Register the repository here
