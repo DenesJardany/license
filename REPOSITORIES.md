@@ -6,7 +6,7 @@ This registry tracks repositories maintained by **Denes Jardany** that are gover
 
 | Repository | URL | Pinned License | Effective Date | Notes / Exceptions |
 | :--- | :--- | :--- | :--- | :--- |
-| *Example: `my-project`* | *`https://github.com/DenesJardany/my-project`* | *`DJ-NCSA v1.0.0`* | *`2026-12-04`* | *Template entry — replace or add your repos below* |
+| `Breaking-News` | https://github.com/DenesJardany/Breaking-News | `DJ-NCSA v1.0.0` | `2026-12-05` | Live world breaking-news PWA |
 
 ---
 
