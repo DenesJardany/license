@@ -7,6 +7,7 @@ This registry tracks repositories maintained by **Denes Jardany** that are gover
 | Repository | URL | Pinned License | Effective Date | Notes / Exceptions |
 | :--- | :--- | :--- | :--- | :--- |
 | `Breaking-News` | https://github.com/DenesJardany/Breaking-News | `DJ-NCSA v1.0.0` | `2026-12-05` | Live world breaking-news PWA |
+| `dunaparty-megallo` | https://github.com/DenesJardany/dunaparty-megallo | `DJ-NCSA v1.0.0` | `2026-12-18` | London-style Hungarian webpage for Dunaparty Megálló in Budapest |
 
 ---
 
